@@ -22,6 +22,6 @@ Name of the folder represent name of the Terraform-ArgoCD
 |   │
 └── VPC-terraform              # Create Public and Private Subnets
     ├── main.tf
-	├── outputs.tf  
+    ├── outputs.tf  
     └── variables.tf           
 ``` 
