@@ -1,0 +1,48 @@
+#-------------------------------------------------------
+# Manifest File to create AWS EKS Cluster in Custom VPC
+#
+# eksctl create cluster -f eks_cluster_prod.yaml
+# eksctl delete cluster -f eks_cluster_prod.yaml
+#-------------------------------------------------------
+
+
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: k8s-prod
+  region: eu-central-1
+  version: "1.36"
+
+vpc:
+  id: "vpc-xxxxxxxxxxxxxxxx"
+
+  clusterEndpoints:
+    publicAccess: true
+    privateAccess: true
+
+  publicAccessCIDRs:
+    - "193.107.17.79/32"
+
+  subnets:
+    public:
+      eu-central-1a:
+        id: "subnet-xxxxxxxxxxxxxxxx"
+      eu-central-1b:
+        id: "subnet-xxxxxxxxxxxxxxxx"
+    private:
+      eu-central-1a:
+        id: "subnet-xxxxxxxxxxxxxxxx"
+      eu-central-1b:
+        id: "subnet-xxxxxxxxxxxxxxxx"
+
+managedNodeGroups:
+  - name: worker-group-1
+    instanceType: t3.medium
+    minSize: 3
+    desiredCapacity: 3
+    maxSize: 3
+    volumeSize: 30
+    privateNetworking: true
+
+
