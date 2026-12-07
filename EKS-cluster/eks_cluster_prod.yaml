@@ -22,7 +22,7 @@ vpc:
     privateAccess: true
 
   publicAccessCIDRs:
-    - "193.107.17.79/32"
+    - "xxxxxxxxxxxxxxxx/32"
 
   subnets:
     public:
