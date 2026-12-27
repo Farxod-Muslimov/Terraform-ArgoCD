@@ -1,0 +1,6 @@
+# Prod Override Values for my Helm Chart
+
+container:
+  image: farxod1992/app2:v1
+
+replicaCount: 3

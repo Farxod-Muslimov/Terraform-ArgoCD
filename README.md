@@ -4,6 +4,29 @@ Name of the folder represent name of the Terraform-ArgoCD
 
 ```
 |
+├── argocd
+|   ├── HelmCharts                 # All Helm Charts
+|   |   ├── MyChart1
+|   |   │   ├── templates
+|   |   |   |   ├── deployment.yaml
+|   |   |   |   ├── service.yaml
+|   |   │   ├── Chart.yaml
+|   |   │   ├── values_prod.yaml   # PROD Values
+|   |   │   └── values.yaml        # Default Values
+|   |   └── MyChart2
+|   |       ├── templates
+|   |       |   ├── deployment.yaml
+|   |       |   ├── service.yaml
+|   |       ├── Chart.yaml
+|   |       ├── values_prod.yaml   # PROD Values
+|   |       └── values.yaml        # Default Values
+|   |
+|   └── k8s-prod                   # EKS Cluster name
+|       ├── applications
+|       │   ├── app1.yaml
+|       │   └── app2.yaml
+|       └── root.yaml              # Root ArgoCD Application
+|
 ├── ArgoCD-terraform            
 |   ├── terraform_argocd_eks       # Deployment of ArgoCD HelmChart
 |   │   ├── argocd.yaml 
