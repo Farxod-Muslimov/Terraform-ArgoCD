@@ -77,7 +77,7 @@ The project consists of the following components:
 ```
 
 ## Technologies Used
-
+```
 | Category                     | Technologies                        |
 
 | Cloud Provider               | AWS                                 |
@@ -90,6 +90,7 @@ The project consists of the following components:
 | GitOps / Continuous Delivery | ArgoCD                              |
 | Version Control              | Git, GitHub                         |
 | Operating System             | Linux                               |
+```
 
 ## Project Workflow
 
@@ -133,7 +134,9 @@ Using the **App of Apps pattern**, the Root Application (`root`) manages two chi
 
 All three applications are successfully deployed and report **Healthy** and **Synced** status.
 
-\<p align="center">   \<img src="images/ArgoCD.JPG" alt="ArgoCD Dashboard showing Root Application and two child applications with Healthy and Synced status" width="100%"> \</p>
+<p align="center">
+  <img src="images/ArgoCD.JPG" alt="AWS EKS Terraform ArgoCD Dashboard" width="100%">
+</p>
 
 **Application Status:**
 
